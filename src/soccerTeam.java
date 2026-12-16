@@ -1,0 +1,70 @@
+public class soccerTeam {
+
+   private String manager;
+   private String teamName;
+   private int numPlayers;
+   private double budget;
+   private String location;
+   private boolean wonTrophies;
+   
+   public soccerTeam() {
+      manager="Alonso";
+      teamName="Chelsea";
+      numPlayers=25;
+      budget=635.3;
+      location="London";
+      wonTrophies=true;
+   }
+  
+   public soccerTeam(String manager, String teamName, int numPlayers, double budget, String location, boolean wonTrophies) {
+      this.manager=manager;
+      this.teamName=teamName;
+      this.numPlayers=numPlayers;
+      this.budget=budget;
+      this.location=location;
+      this.wonTrophies=wonTrophies;
+   }
+   public void buyPlayer(double cost) {
+      numPlayers+=1;
+      budget-=cost;
+   }
+   public String getManager() {
+      return manager;
+   }
+   public String getTeamName() {
+      return teamName;
+   }
+   public int getNumPlayers() {
+      return numPlayers;
+   }
+   public double getBudget() {
+      return budget;
+   }
+   public String getLocation() {
+      return location;
+   }
+   public boolean getWonTrophies() {
+      return wonTrophies;
+   }
+   public void setManager(String manager) {
+      this.manager=manager;
+   }
+   public void setTeamName(String teamName) {
+      this.teamName=teamName;
+   }
+   public void setNumPlayers(int numPlayers) {
+      this.numPlayers=numPlayers;
+   }
+   public void setBudget(double budget) {
+      this.budget=budget;
+   }
+   public void setLocation(String location) {
+      this.location=location;
+   }
+   public void setWonTrophies(boolean wonTrophies) {
+      this.wonTrophies=wonTrophies;
+   }
+   public static void main(String[] args) {
+      
+   }   
+}
