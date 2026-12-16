@@ -6,6 +6,7 @@ public class soccerTeam {
    private double budget;
    private String location;
    private boolean wonTrophies;
+   private player player;
    
    public soccerTeam() {
       manager="Alonso";
