@@ -48,6 +48,7 @@ public class soccerTeam {
    }
    public boolean getWonTrophies() {
       return wonTrophies;
+   }
    public player getPlayer() {
       return player;
    }
