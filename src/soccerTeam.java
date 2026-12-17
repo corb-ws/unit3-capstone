@@ -15,6 +15,7 @@ public class soccerTeam {
       budget=635.3;
       location="London";
       wonTrophies=true;
+      player=player;
    }
   
    public soccerTeam(String manager, String teamName, int numPlayers, double budget, String location, boolean wonTrophies, player player) {
