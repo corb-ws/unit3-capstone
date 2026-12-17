@@ -27,9 +27,10 @@ public class soccerTeam {
       this.wonTrophies=wonTrophies;
       this.player=player;
    }
-   public void buyPlayer(double cost) {
-      numPlayers+=1;
-      budget-=cost;
+   public soccerTeam(String manager, String teamName, int numPlayers) {
+      this.numPlayers=numPlayers;
+      this.manager=manager;
+      this.teamName=teamName;
    }
    public String getManager() {
       return manager;

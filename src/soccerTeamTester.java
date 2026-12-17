@@ -3,6 +3,7 @@ public class soccerTeamTester {
       player a = new player("Palmer");
       soccerTeam team1=new soccerTeam();
       soccerTeam team2=new soccerTeam("Arteta","Arsenal",25,0.0,"London",false,a);
+      soccerTeam team3=new soccerTeam("Bro","FC",11);
       team1.setManager("hi");
       team1.getManager();
       
