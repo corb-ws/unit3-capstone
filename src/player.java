@@ -10,4 +10,8 @@ public class player {
       this.name=name;
       this.height=height;
    }
+   public String toString() {
+      String returnString="";
+      return returnString;
+   }
 }
