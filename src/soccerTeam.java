@@ -47,6 +47,11 @@ public class soccerTeam {
    }
    public boolean getWonTrophies() {
       return wonTrophies;
+   public player getPlayer() {
+      return player;
+   }
+   public void setPlayer(player player) {
+      this.player=player;
    }
    public void setManager(String manager) {
       this.manager=manager;
