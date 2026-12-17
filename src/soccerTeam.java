@@ -17,13 +17,14 @@ public class soccerTeam {
       wonTrophies=true;
    }
   
-   public soccerTeam(String manager, String teamName, int numPlayers, double budget, String location, boolean wonTrophies) {
+   public soccerTeam(String manager, String teamName, int numPlayers, double budget, String location, boolean wonTrophies, player player) {
       this.manager=manager;
       this.teamName=teamName;
       this.numPlayers=numPlayers;
       this.budget=budget;
       this.location=location;
       this.wonTrophies=wonTrophies;
+      this.player=player;
    }
    public void buyPlayer(double cost) {
       numPlayers+=1;
@@ -65,7 +66,4 @@ public class soccerTeam {
    public void setWonTrophies(boolean wonTrophies) {
       this.wonTrophies=wonTrophies;
    }
-   public static void main(String[] args) {
-      
-   }   
 }
