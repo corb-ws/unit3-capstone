@@ -5,25 +5,25 @@ public class soccerTeamTester {
       soccerTeam team2=new soccerTeam("Arteta","Arsenal",25,0.0,"London",false,a);
       soccerTeam team3=new soccerTeam("Bro","FC",11);
       team1.setManager("hi");
-      team1.getManager();
+      System.out.println(team1.getManager());
       
       team1.setTeamName("yo");
-      team1.getTeamName();
+      System.out.println(team1.getTeamName());
       
       team1.setNumPlayers(11);
-      team1.getNumPlayers();
+      System.out.println(team1.getNumPlayers());
       
       team1.setBudget(10.1);
-      team1.getBudget();
+      System.out.println(team1.getBudget());
       
       team1.setLocation("Seattle");
-      team1.getLocation();
+      System.out.println(team1.getLocation());
       
       team1.setWonTrophies(false);
-      team1.getWonTrophies();
+      System.out.println(team1.getWonTrophies());
       
       team1.setPlayer(a);
-      team1.getPlayer();
+      System.out.println(team1.getPlayer());
       
       
    }
