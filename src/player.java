@@ -1,7 +1,13 @@
 public class player {
    private String name;
+   private double height;
    
-   public player(String name) {
+   public player() {
+      name="Palmer";
+      height=70.2;
+   }
+   public player(String name, double height) {
       this.name=name;
+      this.height=height;
    }
 }

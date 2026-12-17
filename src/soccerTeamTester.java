@@ -1,6 +1,6 @@
 public class soccerTeamTester {
    public static void main(String[] args) {
-      player a = new player("Palmer");
+      player a = new player();
       soccerTeam team1=new soccerTeam();
       soccerTeam team2=new soccerTeam("Arteta","Arsenal",25,0.0,"London",false,a);
       soccerTeam team3=new soccerTeam("Bro","FC",11);
