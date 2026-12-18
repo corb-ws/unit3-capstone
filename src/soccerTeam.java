@@ -74,4 +74,15 @@ public class soccerTeam {
    public void setWonTrophies(boolean wonTrophies) {
       this.wonTrophies=wonTrophies;
    }
+   public String toString() {
+      String returnString="";
+      returnString+="Manager: " + manager;
+      returnString+="\nTeam Name: " + teamName;
+      returnString+="\nNumber of Players: " + numPlayers;
+      returnString+="\nBudget: " + budget;
+      returnString+="\nLocation: " + location;
+      returnString+="\nWon Trophies: " + wonTrophies;
+      returnString+="\nPlayer: " + player;
+      return returnString;
+   }
 }

@@ -24,6 +24,8 @@ public class soccerTeamTester {
       
       team1.setPlayer(a);
       System.out.println(team1.getPlayer());
+      System.out.println(a);
+      System.out.println(team2);
       
       
    }

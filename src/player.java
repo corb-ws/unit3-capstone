@@ -12,6 +12,8 @@ public class player {
    }
    public String toString() {
       String returnString="";
+      returnString+="Name: " + name;
+      returnString+="\nHeight: " + height;
       return returnString;
    }
 }
